@@ -8,7 +8,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SukiAmbientCore",
-            url: "https://github.com/LearningMotors/iOS-SDK/releases/download/2.9,0/SukiAmbientCore.xcframework.zip",
-            checksum: "01b57f434bb9fd9d32fa7fabfa1642b03be2328502b2e93e5afbbe96de1b83cf"
+            url: "https://github.com/LearningMotors/iOS-SDK/releases/download/2.9.1/SukiAmbientCore.xcframework.zip",
+            checksum: "af7f3d99dde9bd2a5eb9b348c56fe3189a80b6492fe390dcde2ec67f2f8144b3"
     ]
 )
